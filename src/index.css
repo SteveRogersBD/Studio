@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-inter;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .font-inter {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  .bg-studia {
+    background: radial-gradient(circle at 20% 0%, #1A1A1A, #0E0E0E 60%, #0B0B0B);
+    position: relative;
+  }
+  
+  .bg-studia::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+      radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+      radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+      radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 20px 20px, 30px 30px, 40px 40px;
+    pointer-events: none;
+    opacity: 0.3;
+  }
+  
+  .gradient-teal {
+    background: linear-gradient(135deg, #00F5A0 0%, #00D9F5 100%);
+  }
+  
+  .gradient-purple {
+    background: linear-gradient(135deg, #9D50BB 0%, #E838F0 100%);
+  }
+  
+  .gradient-orange {
+    background: linear-gradient(135deg, #FF6A00 0%, #FFD700 100%);
+  }
+  
+  .gradient-green {
+    background: linear-gradient(135deg, #1DB954 0%, #27C0FF 100%);
+  }
+  
+  .border-gradient-teal {
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #1E1E1E, #1E1E1E) padding-box,
+                linear-gradient(135deg, #00F5A0, #00D9F5) border-box;
+  }
+  
+  .border-gradient-purple {
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #1E1E1E, #1E1E1E) padding-box,
+                linear-gradient(135deg, #9D50BB, #E838F0) border-box;
+  }
+  
+  .border-gradient-orange {
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #1E1E1E, #1E1E1E) padding-box,
+                linear-gradient(135deg, #FF6A00, #FFD700) border-box;
+  }
+  
+  .border-gradient-green {
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #1E1E1E, #1E1E1E) padding-box,
+                linear-gradient(135deg, #1DB954, #27C0FF) border-box;
+  }
+  
+  .glow-teal {
+    box-shadow: 0 0 20px rgba(0, 245, 160, 0.2);
+  }
+  
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(157, 80, 187, 0.2);
+  }
+  
+  .glow-orange {
+    box-shadow: 0 0 20px rgba(255, 106, 0, 0.2);
+  }
+  
+  .glow-green {
+    box-shadow: 0 0 20px rgba(29, 185, 84, 0.2);
+  }
+  
+  .glow-hover-teal:hover {
+    box-shadow: 0 0 30px rgba(0, 245, 160, 0.3);
+  }
+  
+  .glow-hover-purple:hover {
+    box-shadow: 0 0 30px rgba(157, 80, 187, 0.3);
+  }
+  
+  .glow-hover-orange:hover {
+    box-shadow: 0 0 30px rgba(255, 106, 0, 0.3);
+  }
+  
+  .glow-hover-green:hover {
+    box-shadow: 0 0 30px rgba(29, 185, 84, 0.3);
+  }
+  
+  .nav-active {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 3px solid transparent;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05)),
+                      linear-gradient(180deg, #00F5A0, #00D9F5);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+  
+  .nav-hover:hover {
+    background: rgba(255, 255, 255, 0.03);
+  }
+  
+  .focus-ring:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 245, 160, 0.3);
+  }
+}
